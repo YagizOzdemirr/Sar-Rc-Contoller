@@ -7,7 +7,11 @@
     <uses-feature android:name="android.hardware.bluetooth" android:required="true" />
     <uses-feature android:name="android.hardware.sensor.accelerometer" android:required="false" />
 
-    <application android:label="SAR Controler" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+    <application
+        android:label="SAR Controler"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher"
+        android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
         <activity
             android:name=".MainActivity"
             android:exported="true"
